@@ -10,6 +10,7 @@ void push(int val) {
     else {
         top++;
         stack[top] = val;
+        printf("%d pushed to stack\n", val);
     }
 }
 
@@ -17,6 +18,7 @@ void pop() {
     if (top == -1)
         printf("Stack Underflow\n");
     else
+        printf("%d popped from stack\n", stack[top]); 
         top--;
 }
 
